@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <canvas id="board" width="300" height="600"></canvas>
+        </div>
+        <div class="side-panel">
+            <h1 class="logo">TETRIS</h1>
+            <div class="info-block">
+                <span class="label">SCORE</span>
+                <span class="value" id="score">0</span>
+            </div>
+            <div class="info-block">
+                <span class="label">LEVEL</span>
+                <span class="value" id="level">1</span>
+            </div>
+            <div class="info-block">
+                <span class="label">LINES</span>
+                <span class="value" id="lines">0</span>
+            </div>
+            <div class="info-block next-block">
+                <span class="label">NEXT</span>
+                <canvas id="next" width="120" height="120"></canvas>
+            </div>
+            <div class="controls">
+                <span>← → 移动</span>
+                <span>↑ 旋转</span>
+                <span>↓ 加速</span>
+                <span>空格 直落</span>
+                <span>P 暂停</span>
+            </div>
+        </div>
+    </div>
+    <div class="overlay" id="overlay">
+        <div class="overlay-box" id="overlayBox">
+            <h2 id="overlayTitle">TETRIS</h2>
+            <p id="overlayText">按任意键开始游戏</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
